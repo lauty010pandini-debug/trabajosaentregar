@@ -1,0 +1,29 @@
+.frase-1 {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.frase-2 {
+    font-family: Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.frase-3 {
+    font-family: "Courier New", monospace;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.frase-4 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    text-decoration: underline;
+}
+
+.frase-5 {
+    font-family: Tahoma, sans-serif;
+    font-size: 24px;
+    text-transform: uppercase;
+}

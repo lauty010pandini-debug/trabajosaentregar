@@ -1,0 +1,19 @@
+h1 {
+    color: #1e293b;
+}
+
+.p-arial {
+    font-family: Arial, sans-serif;
+}
+
+.p-verdana {
+    font-family: Verdana, sans-serif;
+}
+
+.p-courier {
+    font-family: "Courier New", monospace;
+}
+
+.p-times {
+    font-family: "Times New Roman", serif;
+}
