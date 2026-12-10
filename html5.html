@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Jugador</title>
+</head>
+<body>
+
+  <h2>Ficha del Jugador</h2>
+
+  <form id="formJugador">
+    <!-- Nombre del jugador -->
+    <label for="nombre">Nombre del jugador:</label><br>
+    <input type="text" id="nombre" name="nombre" placeholder="Ej. Lionel Messi" required>
+    <br><br>
+
+    <!-- Categoría (<select>) -->
+    <label for="categoria">Categoría:</label><br>
+    <select id="categoria" name="categoria" required>
+      <option value=""> Selecciona una categoría </option>
+      <option value="infantil">Infantil</option>
+      <option value="juvenil">Juvenil</option>
+      <option value="Primera">Mayor</option>
+      <option value="veteranos">Veteranos</option>
+    </select>
+    <br><br>
+
+    <!-- Posición de juego (radio) -->
+    <fieldset>
+      <legend>Posición de juego:</legend>
+      <input type="radio" id="Arquero" name="posicion" value="Arquero" required>
+      <label for="portero">Arquero/Pivot/Fullback</label><br>
+
+      <input type="radio" id="defensa" name="posicion" value="defensa">
+      <label for="defensa">Defensa/Alero/Ala</label><br>
+
+      <input type="radio" id="mediocampista" name="posicion" value="mediocampista">
+      <label for="mediocampista">Mediocampista/Base/Centro</label><br>
+
+      <input type="radio" id="delantero" name="posicion" value="delantero">
+      <label for="delantero">Delantero/Escolta/Foward</label>
+    </fieldset>
+    <br>
+
+    <!-- Deportes que practica (checkbox) -->
+    <fieldset>
+      <legend>Deportes que practica:</legend>
+      <input type="checkbox" id="futbol" name="deportes" value="Fútbol">
+      <label for="futbol">Fútbol</label><br>
+
+      <input type="checkbox" id="basquet" name="deportes" value="Básquet">
+      <label for="basquet">Básquet</label><br>
+
+      <input type="checkbox" id="Rugby" name="deportes" value="Rugby">
+      <label for="Rugby">Rugby</label><br>
+
+    </fieldset>
+    <br>
+
+    <!-- Comentarios del entrenador (textarea) -->
+    <label for="comentarios">Comentarios del entrenador:</label><br>
+    <textarea id="comentarios" name="comentarios" rows="4" cols="40" placeholder="Escribe observaciones sobre el rendimiento del jugador"></textarea>
+    <br><br>
+
+    <!-- Botón de envío -->
+    <button type="submit">Guardar datos</button>
+  </form>
+
+  <div id="resultado" style="margin-top: 20px;"></div>
+
+  <script>
+    const form = document.getElementById("formJugador");
+    const resultado = document.getElementById("resultado");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault(); // Evita que la página se recargue o falle al enviar
+
+      const nombre = document.getElementById("nombre").value.trim();
+      const categoria = document.getElementById("categoria").options[document.getElementById("categoria").selectedIndex].text;
+      const posicionInput = document.querySelector('input[name="posicion"]:checked');
+      const posicion = posicionInput ? posicionInput.nextElementSibling.textContent : "";
+
+      const deportes = Array.from(document.querySelectorAll('input[name="deportes"]:checked'))
+        .map(checkbox => checkbox.value);
+
+      const comentarios = document.getElementById("comentarios").value.trim() || "Sin comentarios";
+
+      resultado.innerHTML = `
+        <h3>Datos guardados correctamente</h3>
+        <p><strong>Nombre:</strong> ${nombre}</p>
+        <p><strong>Categoría:</strong> ${categoria}</p>
+        <p><strong>Posición:</strong> ${posicion}</p>
+        <p><strong>Deportes:</strong> ${deportes.length ? deportes.join(", ") : "Ninguno seleccionado"}</p>
+        <p><strong>Comentarios:</strong> ${comentarios}</p>
+      `;
+    });
+  </script>
+
+</body>
+</html>
