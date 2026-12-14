@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctico N° 2 - Diseño Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="mejorandopagwebhtm5ycss3.css">
+</head>
+<body id="top">
+  <div class="contenedor-principal">
+
+    <header class="header">
+      <div class="header-arriba">
+        <a href="#top" class="logo">WebPráctico</a>
+        <nav class="nav">
+          <a href="#bloque-1">Cajas</a>
+          <a href="#bloque-2">Espacios</a>
+          <a href="#bloque-3">Estilos</a>
+          <a href="#sobre-nosotros">Sobre nosotros</a>
+        </nav>
+      </div>
+
+      <h1>Mejorando la página web</h1>
+      <p class="subtitulo">Trabajo práctico sobre contenedores, bordes, padding y margin</p>
+      <img class="img-portada" src="https://www.systemzaragoza.com/wp-content/uploads/0004_CSS3_and_HTML5.webp" alt="Banner de diseño web">
+    </header>
+
+    <main class="main">
+
+      <section id="bloque-1" class="seccion sec-1">
+        <h2>Contenedores y ancho máximo</h2>
+        <img class="img-sec" src="https://disenet.com/wp-content/uploads/2025/06/contenedores.jpg" alt="Imagen de la sección 1">
+        <p>
+          Usar contenedores ayuda a ordenar cada parte de la página para que todo tenga un lugar claro.
+          Cuando ponemos un ancho máximo evitamos que el contenido se estire demasiado en pantallas grandes.
+          Además, separar cada tema en su propia caja permite aplicar estilos distintos sin complicar el código.
+          De esta forma el sitio se ve más limpio y fácil de recorrer.
+          Es una buena base antes de pasar a diseños más complejos.
+        </p>
+        <a href="#bloque-2" class="btn">Ver siguiente</a>
+      </section>
+
+      <section id="bloque-2" class="seccion sec-2">
+        <h2>Uso de padding y margin</h2>
+        <img class="img-sec" src="https://www.loading.es/blog/wp-content/uploads/diferencia-margin-padding.jpg" alt="Imagen de la sección 2">
+        <p>
+          El padding sirve para darle aire por dentro a cada contenedor y separar el texto de los bordes.
+          Si no ponemos padding, las palabras y las imágenes quedan pegadas y cuesta más leer.
+          Por otro lado, el margin separa un bloque de otro o deja espacio entre elementos como un botón y un párrafo.
+          Ir probando distintos valores nos muestra cómo cambia el equilibrio visual de la página.
+          Con un poco de práctica se nota rápido cuándo conviene usar uno u otro.
+        </p>
+        <a href="#bloque-3" class="btn">Ver siguiente</a>
+      </section>
+
+      <section id="bloque-3" class="seccion sec-3">
+        <h2>Bordes, colores y tipografía</h2>
+        <img class="img-sec" src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVfbdy5ozi9dridIAR2qUz5ANu8OSD9KB3xaulYUBTwc08gMHQpSDqesE&s=10" alt="Imagen de la sección 3">
+        <p>
+          Cambiar colores, bordes y fuentes le da otra cara a la página respecto al práctico anterior.
+          Cada contenedor puede llevar un borde diferente para distinguir mejor las secciones.
+          También podemos redondear algunas esquinas y sumar sombras suaves para destacar los bloques.
+          Elegir una tipografía legible ayuda a que el contenido resulte más agradable a la vista.
+          Lo importante es que el diseño sea prolijo y no sature la pantalla.
+        </p>
+        <a href="#sobre-nosotros" class="btn">Ir a Sobre nosotros</a>
+      </section>
+
+      <section id="sobre-nosotros" class="seccion sobre-nosotros">
+        <h2>Sobre nosotros</h2>
+        <p>
+          Este sitio fue armado para resolver la Actividad Práctica N° 2 de Laboratorio de Aplicaciones y programacion, aplicando contenedores, espaciados internos y externos, bordes y estilos en CSS.
+        </p>
+      </section>
+
+      <section class="seccion extra-box">
+        <h2>Novedades y contacto</h2>
+        <div class="tarjetas">
+          <div class="tarjeta">
+            <h3>Novedad</h3>
+            <p>Practicando estructura en HTML y estilos en CSS paso a paso.</p>
+          </div>
+          <div class="tarjeta">
+            <h3>Consejo</h3>
+            <p>Probar cambios chicos en el CSS y recargar el navegador para ver el efecto.</p>
+          </div>
+        </div>
+
+        <form class="contacto">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" placeholder="Tu nombre">
+
+          <label for="correo">Email</label>
+          <input id="correo" type="email" placeholder="ejde@gmail.com">
+
+          <label for="comentario">Mensaje</label>
+          <textarea id="comentario" rows="3" placeholder="Escribí tu mensaje"></textarea>
+
+          <button type="submit" class="btn">Enviar</button>
+        </form>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p><strong>Autor:</strong> Lautaro Niz</p>
+      <p><strong>Curso:</strong> 6° 2da G2</p>
+      <p><strong>Año:</strong> 2026</p>
+      <a href="#top" class="btn btn-arriba">Volver al inicio</a>
+    </footer>
+
+  </div>
+</body>
+</html>
