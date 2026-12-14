@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ficha de Ingreso Taller</title>
+</head>
+<body>
+
+  <h2>Ingreso de Equipo al Taller</h2>
+
+  <form action="#" method="POST">
+    <p>
+      <label for="cliente">Nombre del Cliente:</label><br>
+      <input type="text" id="cliente" name="cliente" required>
+    </p>
+
+    <p>
+      <label for="email">Correo Electrónico:</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+
+    <p>
+      <label for="dispositivo">Tipo de Dispositivo:</label><br>
+      <select id="dispositivo" name="dispositivo" required>
+        <option value="">Elegir opción</option>
+        <option value="notebook">Notebook</option>
+        <option value="pc">PC de Escritorio</option>
+        <option value="celular">Celular</option>
+        <option value="consola">Consola</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="fecha">Fecha de Ingreso:</label><br>
+      <input type="date" id="fecha" name="fecha" required>
+    </p>
+
+    <p>
+      <label for="falla">Descripción de la Falla:</label><br>
+      <textarea id="falla" name="falla" rows="4" cols="35" placeholder="Ej: No prende la pantalla, hace ruido el ventilador" required></textarea>
+    </p>
+
+    <button type="submit">Registrar ingreso</button>
+  </form>
+
+</body>
+</html>
